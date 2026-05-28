@@ -1,0 +1,6 @@
+{
+  "name": "GARILOC",
+  "description": "Agence de location de véhicules premium - Roulez vers vos rêves, un plaisir accessible à tous.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}

@@ -1,0 +1,28 @@
+<!doctype html>
+<html lang="fr">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>GARILOC | Location de Véhicules Premium & Sport Tarbes</title>
+    <link rel="manifest" href="/manifest.json" />
+    <meta name="theme-color" content="#ccff00" />
+    <meta name="apple-mobile-web-app-capable" content="yes" />
+    <meta name="apple-mobile-web-app-status-bar-style" content="black-translucent" />
+    <link rel="apple-touch-icon" href="https://img.icons8.com/nolan/256/car.png" />
+    <link rel="icon" type="image/png" href="https://img.icons8.com/nolan/64/car.png" />
+    <script>
+      if ('serviceWorker' in navigator) {
+        window.addEventListener('load', () => {
+          navigator.serviceWorker.register('/sw.js')
+            .then(reg => console.log('GARILOC PWA Service Worker chargé !'))
+            .catch(err => console.log('Erreur Service Worker:', err));
+        });
+      }
+    </script>
+  </head>
+  <body class="bg-neutral-950 text-zinc-100">
+    <div id="root"></div>
+    <script type="module" src="/src/main.tsx"></script>
+  </body>
+</html>
+
